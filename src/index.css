@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Optional: Add a custom font import for the Inter font used in AppContent */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+/* Optional: Set a global default background color for the body */
+body {
+  /* This ensures the initial background is dark before the component loads */
+  background-color: #0c0c1e; 
+}
